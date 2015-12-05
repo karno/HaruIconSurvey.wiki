@@ -88,12 +88,7 @@
 ## Z: その他各路線
 ### [ふりかけ鉄道](lines_furikake): ZC: [Capital Line](lines_furikake_capital)
 ### [SRH](lines_srh): ZG: [外環線](lines_srh_gaikan)
-### [かき地下鉄](lines_srh): ZH: [姫子線](lines_srh_himeko)
-### [キルミー鉄道](lines_killme): ZK: [ゆっくりライン](lines_srh_yukkuri)
-### [鮭の子村交通局](lines_sakenoko): Z: [線](lines_srh_)
-### [](lines_): Z: [線](lines_srh_)
-### [](lines_): Z: [線](lines_srh_)
-### [](lines_): Z: [線](lines_srh_)
-### [](lines_): Z: [線](lines_srh_)
-### [](lines_): Z: [線](lines_srh_)
-
+### [かき地下鉄](lines_kakisubway): ZH: [姫子線](lines_kakisubway_himeko)
+### [キルミー鉄道](lines_killme): ZK: [ゆっくりライン](lines_killme_yukkuri)
+### [鮭の子村交通局](lines_sakenoko): ZS: [寿司線](lines_sakenoko_sushi)
+### [はる地下鉄](lines_harusubway): ZT: [調布市地下鉄線](lines_harusubway_chofu)

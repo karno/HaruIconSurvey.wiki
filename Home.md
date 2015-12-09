@@ -39,7 +39,7 @@ http://haruicon.com/
 
 ## S: [はる高速旅客鉄道](lines_shinkansen)
 + SC: [中央新幹線](lines_shinkansen_chuo)
-+ SN: [南北新幹線](lines_shinkansen_nanboku
++ SN: [南北新幹線](lines_shinkansen_nanboku)
 
 ## M: [ムメイ高速鉄道](lines_mumeihr)
 + MM: [ムメイ高速鉄道本線](lines_mumeihr_main)

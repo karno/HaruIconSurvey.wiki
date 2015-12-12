@@ -30,12 +30,12 @@ http://haruicon.com/
 + RJ/RT: [城南・新津線](lines_harurail_jounan_niitsu)
 + RS: [城津線(西城線)](lines_harurail_jotsu)
 
-## E: [はる急行鉄道](lines_haruexpress)
-+ ET/EX: [月沢線](lines_haruexpress_tsukisawa) ([本線](lines_haruexpress_tsukisawa#main)・[急行線](lines_haruexpress_tsukisawa#express))
-+ EN: [南海急行線](lines_haruexpress_nankai_exp)
-+ EH/EE: [北越線](lines_haruexpress_hokuetsu) ([本線](lines_haruexpress_hokuetsu#main)・[急行線](lines_haruexpress_hokuetsu#express))
-+ ES: [参宮線](lines_haruexpress_sangu)
-+ EC: [中部丘陵線](lines_haruexpress_chubu_kyuryo)
+## X: [はる急行鉄道](lines_haruexpress)
++ XT/XX: [月沢線](lines_haruexpress_tsukisawa) ([本線](lines_haruexpress_tsukisawa#main)・[急行線](lines_haruexpress_tsukisawa#express))
++ XN: [南海急行線](lines_haruexpress_nankai_exp)
++ XH/XE: [北越線](lines_haruexpress_hokuetsu) ([本線](lines_haruexpress_hokuetsu#main)・[急行線](lines_haruexpress_hokuetsu#express))
++ XS: [参宮線](lines_haruexpress_sangu)
++ XC: [中部丘陵線](lines_haruexpress_chubu_kyuryo)
 
 ## S: [はる高速旅客鉄道](lines_shinkansen)
 + SC: [中央新幹線](lines_shinkansen_chuo)
